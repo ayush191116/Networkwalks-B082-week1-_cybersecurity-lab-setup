@@ -50,5 +50,27 @@ Step 5. Setup the IP configuration of Kali Linux
 
 Step 6. Take snapshot of the VM
 <img width="2037" height="1121" alt="WhatsApp Image 2026-08-13 at 12 49 10" src="https://github.com/user-attachments/assets/40184d0b-001d-4ec1-9d3e-cbfe0be4120b" />
+What I leran
+Through this project, I gained practical experience in setting up and managing a virtual cybersecurity environment using VirtualBox and Kali Linux. I also developed a better understanding of how virtual networks can be used safely for cybersecurity testing.
+
+The main concepts I learned include:
+
+1. VirtualBox Environment Setup
+I learned how to create, configure, and manage virtual machines using VirtualBox. This included allocating system resources and selecting appropriate network adapter settings for a cybersecurity laboratory.
+2. Network Connectivity Testing
+I learned how to check communication between virtual machines and troubleshoot network connectivity problems. I used basic networking commands to verify IP addresses, connectivity, and network configuration.
+3. Kali Linux Configuration
+I gained practical experience working with Kali Linux and learned how to configure its network settings. I also became more familiar with using the Linux terminal to perform basic system and networking tasks.
+. Virtual Network Isolation
+I learned why isolated or controlled virtual networks are useful for cybersecurity practice. Keeping testing machines within a controlled environment helps reduce the risk of accidentally affecting external systems.
+5. Network Troubleshooting
+I learned how to identify common networking issues, such as incorrect IP configuration, unsuitable adapter modes, or communication problems between virtual machines. This improved my ability to troubleshoot problems systematically.
+6. Safe Cybersecurity Testing
+I learned the importance of performing security experiments only within an authorised and controlled environment. A virtual lab provides a safer way to practise cybersecurity techniques without targeting real-world systems.
+7. Backup and Recovery
+I learned how VM snapshots can be used to save a working state of a virtual machine. This allows the system to be restored easily if an experiment causes configuration problems.
+8. Technical Documentation
+I learned that recording configuration steps, commands, screenshots, problems, and solutions is an important part of a cybersecurity project. Good documentation makes the work easier to understand, reproduce, and evaluate.
+Overall, this project improved my practical understanding of virtualisation, Linux networking, troubleshooting, and safe cybersecurity lab practices.
 
 
