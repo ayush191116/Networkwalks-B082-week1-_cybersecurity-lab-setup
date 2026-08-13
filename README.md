@@ -3,9 +3,9 @@ Cybersecurity Lab Environment Setup
 
 Building an isolated virtual lab for penetration testing and ethical hacking practice
 
-📌Project Overview: This project focuses on setting up a virtual cybersecurity and penetration-testing laboratory using VirtualBox and Kali Linux.
+Project Overview: This project focuses on setting up a virtual cybersecurity and penetration-testing laboratory using VirtualBox and Kali Linux.
 
-📌The purpose of the lab is to create a controlled environment where cybersecurity tools, network scanning, reconnaissance, vulnerability assessment, and other security-testing activities can be performed safely and repeatedly.
+The purpose of the lab is to create a controlled environment where cybersecurity tools, network scanning, reconnaissance, vulnerability assessment, and other security-testing activities can be performed safely and repeatedly.
 
 The lab is configured on a private virtual network so that additional machines can be added later and used as targets for authorized security testing.
 
@@ -30,3 +30,8 @@ Lab Setup Procedure:
 
 Step 1. Download & install 7-zip: https://7-zip.org/download.html
 Step 2. Download & install Virtualbox on your laptop/PC: https://virtualbox.org/wiki/Downloads
+Step 3. Configure the network settings on your Virtualbox (create NATNetwork in 10.0.0.0/24)
+Step 4. Download & import Kali Linux Virtual Machine in your Virtualbox: https://kali.org/get-kali
+Step 5. Setup the IP configuration of Kali Linux
+Step 6. Take snapshot of the VM
+
