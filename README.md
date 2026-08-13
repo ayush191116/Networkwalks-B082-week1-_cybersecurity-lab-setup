@@ -45,6 +45,7 @@ Step 5. Setup the IP configuration of Kali Linux
 <img width="2040" height="1528" alt="WhatsApp Image 2026-08-13 at 12 38 38" src="https://github.com/user-attachments/assets/368dd4a2-f759-4953-99a4-fb221c3175cd" />
 
 <img width="1198" height="1600" alt="WhatsApp Image 2026-08-13 at 12 38 42" src="https://github.com/user-attachments/assets/cbcf65af-87cf-4ce3-98ed-58af0c9c0370" />
+<img width="2040" height="1528" alt="WhatsApp Image 2026-08-13 at 12 55 19" src="https://github.com/user-attachments/assets/be0a84d6-94a4-4dd4-900a-9621930538f3" />
 
 
 Step 6. Take snapshot of the VM
