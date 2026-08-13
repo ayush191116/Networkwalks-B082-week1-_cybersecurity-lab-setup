@@ -70,4 +70,18 @@ I learned how VM snapshots can be used to save a working state of a virtual mach
 I learned that recording configuration steps, commands, screenshots, problems, and solutions is an important part of a cybersecurity project. Good documentation makes the work easier to understand, reproduce, and evaluate.
 Overall, this project improved my practical understanding of virtualisation, Linux networking, troubleshooting, and safe cybersecurity lab practices.
 
+Tools & Resources
+
+7-Zip: https://7-zip.org/download.html
+VirtualBox: https://virtualbox.org/wiki/Downloads
+Kali Linux: https://kali.org/get-kali
+
+Author
+ Rana Ayush
+Cybersecurity Professional B082
+https://www.linkedin.com/in/ayush-rana-5026a4312?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+Project Information
+Program Name: Cybersecurity at Networkwalks | Week: 01 | Project: Cybersecurity & Pentesting Lab Setup | Repository: GitHub
+
 
