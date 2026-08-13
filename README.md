@@ -42,6 +42,15 @@ Step 4. Download & import Kali Linux Virtual Machine in your Virtualbox: https:/
 
 Step 5. Setup the IP configuration of Kali Linux
 <img width="2040" height="1528" alt="WhatsApp Image 2026-08-13 at 12 34 19" src="https://github.com/user-attachments/assets/874a3755-b3f6-47b1-b6ad-019b9356184e" />
+<img width="2040" height="1528" alt="WhatsApp Image 2026-08-13 at 12 38 38" src="https://github.com/user-attachments/assets/368dd4a2-f759-4953-99a4-fb221c3175cd" />
+
+<img width="1198" height="1600" alt="WhatsApp Image 2026-08-13 at 12 38 42" src="https://github.com/user-attachments/assets/cbcf65af-87cf-4ce3-98ed-58af0c9c0370" />
+<img width="1198" height="1600" alt="WhatsApp Image 2026-08-13 at 12 38 42 (1)" src="https://github.com/user-attachments/assets/1061af0f-7ef7-49ed-8877-9116488004d9" /><img width="1198" height="1600" alt="WhatsApp Image 2026-08-13 at 12 38 42 (2)" src="https://github.com/user-attachments/assets/67ad758a-1ebe-459b-9525-4238bdc136d8" />
+<img width="1198" height="1600" alt="WhatsApp Image 2026-08-13 at 12 38 43" src="https://github.com/user-attachments/assets/6600677f-bbc7-4e70-bd44-c4d840441ad5" />
+
+
+
+
 
 
 Step 6. Take snapshot of the VM
