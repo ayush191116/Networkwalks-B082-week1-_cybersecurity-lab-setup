@@ -52,9 +52,6 @@ Step 6. Take snapshot of the VM
 <img width="2037" height="1121" alt="WhatsApp Image 2026-08-13 at 12 49 10" src="https://github.com/user-attachments/assets/40184d0b-001d-4ec1-9d3e-cbfe0be4120b" />
 What I leran
 Through this project, I gained practical experience in setting up and managing a virtual cybersecurity environment using VirtualBox and Kali Linux. I also developed a better understanding of how virtual networks can be used safely for cybersecurity testing.
-
-The main concepts I learned include:
-
 1. VirtualBox Environment Setup
 I learned how to create, configure, and manage virtual machines using VirtualBox. This included allocating system resources and selecting appropriate network adapter settings for a cybersecurity laboratory.
 2. Network Connectivity Testing
