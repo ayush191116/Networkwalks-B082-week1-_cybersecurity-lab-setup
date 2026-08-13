@@ -1,3 +1,4 @@
+
 # Networkwalks-B082-week1-_cybersecurity-lab-setup
 Cybersecurity Lab Environment Setup
 
@@ -30,6 +31,7 @@ Lab Setup Procedure:
 
 Step 1. Download & install 7-zip: https://7-zip.org/download.html
 Step 2. Download & install Virtualbox on your laptop/PC: https://virtualbox.org/wiki/Downloads
+<img width="1274" height="728" alt="Screenshot 2026-05-27 192616" src="https://github.com/user-attachments/assets/dd514744-f4b7-4fff-aa5a-48575b5a91d5" />
 Step 3. Configure the network settings on your Virtualbox (create NATNetwork in 10.0.0.0/24)
 Step 4. Download & import Kali Linux Virtual Machine in your Virtualbox: https://kali.org/get-kali
 Step 5. Setup the IP configuration of Kali Linux
