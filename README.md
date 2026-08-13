@@ -37,6 +37,9 @@ Step 2. Download & install Virtualbox on your laptop/PC: https://virtualbox.org/
 Step 3. Configure the network settings on your Virtualbox (create NATNetwork in 10.0.0.0/24)
 <img width="1345" height="697" alt="Screenshot 2026-08-14 121344" src="https://github.com/user-attachments/assets/2c3a2967-7a57-4a20-892a-9662864c08ac" />
 Step 4. Download & import Kali Linux Virtual Machine in your Virtualbox: https://kali.org/get-kali
+<img width="1600" height="1198" alt="WhatsApp Image 2026-08-13 at 12 25 32" src="https://github.com/user-attachments/assets/418eba2d-2952-40a6-812b-9322ba3d3a10" />
+
+
 Step 5. Setup the IP configuration of Kali Linux
 Step 6. Take snapshot of the VM
 
