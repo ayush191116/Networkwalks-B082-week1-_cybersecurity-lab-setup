@@ -31,9 +31,11 @@ Lab Setup Procedure:
 
 Step 1. Download & install 7-zip: https://7-zip.org/download.html
 Step 2. Download & install Virtualbox on your laptop/PC: https://virtualbox.org/wiki/Downloads
-<img width="1345" height="697" alt="Screenshot 2026-08-14 121344" src="https://github.com/user-attachments/assets/2c3a2967-7a57-4a20-892a-9662864c08ac" />
+<img width="1356" height="665" alt="Screenshot 2026-08-14 122129" src="https://github.com/user-attachments/assets/b77f7b5f-a1f8-4156-85a1-d5df96b58828" />
+
 
 Step 3. Configure the network settings on your Virtualbox (create NATNetwork in 10.0.0.0/24)
+<img width="1345" height="697" alt="Screenshot 2026-08-14 121344" src="https://github.com/user-attachments/assets/2c3a2967-7a57-4a20-892a-9662864c08ac" />
 Step 4. Download & import Kali Linux Virtual Machine in your Virtualbox: https://kali.org/get-kali
 Step 5. Setup the IP configuration of Kali Linux
 Step 6. Take snapshot of the VM
